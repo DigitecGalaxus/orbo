@@ -38,8 +38,7 @@ jobs:
 
   e2e:
     name: E2E
-    # Playwright 1.55 has no Chromium build for Ubuntu 26.04 (ubuntu-latest).
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - name: Checkout sources
