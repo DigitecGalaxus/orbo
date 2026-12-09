@@ -22,3 +22,8 @@ updates:
     groups:
       npm:
         patterns: ["*"]
+      # Put all security updates in one PR. Separate PRs all change
+      # pnpm-lock.yaml and need a rebase after each merge.
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
