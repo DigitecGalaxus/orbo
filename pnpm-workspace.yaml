@@ -3,6 +3,9 @@ packages:
   - examples/*
   - e2e
 
+allowBuilds:
+  esbuild: false
+
 ignoredBuiltDependencies:
   - esbuild
 

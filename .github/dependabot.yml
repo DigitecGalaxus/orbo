@@ -1,0 +1,24 @@
+version: 2
+updates:
+  # Keep the SHA-pinned actions current. Wait 7 days before a new release is proposed.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  # The Changeset job fails on these PRs when a published package changes.
+  # Add a changeset to the PR before you merge it.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      npm:
+        patterns: ["*"]
