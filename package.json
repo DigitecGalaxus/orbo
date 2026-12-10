@@ -30,7 +30,7 @@
     "release": "changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.29.7",
+    "@changesets/cli": "^3.1.0",
     "typescript": "^5.9.2"
   },
   "engines": {
