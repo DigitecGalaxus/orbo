@@ -1,5 +1,11 @@
 # orbo
 
+## 3.5.3
+
+### Patch Changes
+
+- 4a7062d: Remove the test files from the npm package
+
 ## 3.5.2
 
 ### Patch Changes
