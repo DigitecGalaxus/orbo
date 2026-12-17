@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@rspack/cli": "^1.5.8",
-    "@rspack/core": "^1.5.8",
+    "@rspack/core": "^2.3.7",
     "@types/node": "24.3.3",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
